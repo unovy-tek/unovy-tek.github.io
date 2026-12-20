@@ -18,7 +18,8 @@ Site statique (HTML, CSS, JavaScript), sans dépendance ni outil de build.
 4. Patienter 1 à 3 minutes : le site est en ligne.
 
 ## Mises à jour courantes
-- **Téléphone / WhatsApp** : rechercher `221786302224` dans `index.html` et `assets/js/main.js`.
-- **E-mail professionnel** : ajouter une ligne dans la liste de contact (`<dl class="contact-list">`) lorsque l'adresse existe.
+- **Téléphone / WhatsApp** : rechercher `221702023646` dans `index.html`, `mentions-legales.html` et `assets/js/main.js`.
+- **E-mail** : rechercher `unovytek@gmail.com` (accueil, mentions légales, `main.js`).
+- **Réseaux sociaux** : ajouter les liens dans le pied de page de `index.html` dès que les adresses des pages sont connues.
 - **Références clients, réalisations, partenaires** : à ajouter uniquement lorsqu'elles sont documentées.
-- **Mentions légales** (NINEA, RCCM, adresse) : à ajouter dans le pied de page lorsque disponibles.
+- **Mentions légales** : `mentions-legales.html` (NINEA, RCCM, adresse, hébergement, données personnelles).
